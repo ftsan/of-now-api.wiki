@@ -1,6 +1,6 @@
 Welcome to the of-now-api wiki!
 
-要件 
+## 要件 
 * 新規にユーザを登録できる
 
 * オフィスにいる人全員を返す
